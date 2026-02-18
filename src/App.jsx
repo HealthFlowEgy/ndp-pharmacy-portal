@@ -4,9 +4,9 @@ import Keycloak from "keycloak-js";
 
 // ── Keycloak Configuration ──────────────────────────────────────
 const keycloakConfig = {
-  url: import.meta.env.VITE_KEYCLOAK_URL || "https://keycloak.healthflow.tech",
-  realm: import.meta.env.VITE_KEYCLOAK_REALM || "RegistryAdmin",
-  clientId: import.meta.env.VITE_KEYCLOAK_CLIENT_ID || "pharmacy-portal",
+  url: (import.meta.env.VITE_KEYCLOAK_URL || "https://keycloak.healthflow.tech").trim(),
+  realm: (import.meta.env.VITE_KEYCLOAK_REALM || "RegistryAdmin").trim(),
+  clientId: (import.meta.env.VITE_KEYCLOAK_CLIENT_ID || "pharmacy-portal").trim(),
 };
 
 const keycloak = new Keycloak(keycloakConfig);
